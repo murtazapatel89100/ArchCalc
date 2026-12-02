@@ -50,6 +50,7 @@ app/
 | `get_history()` | `commands/history.rs` | Read `history.json` |
 | `get_system_info()` | `commands/system.rs` | CPU, memory, swap, network, OS and uptime via `sysinfo` |
 | `save_export_file(path, contents)` | `commands/export.rs` | Write an exported quote to the path chosen in the save dialog. Only `.pdf`, `.docx`, `.md`, `.xlsx` and `.csv` are accepted. |
+| `greet(name)` | `lib.rs` | Leftover from the Tauri template; not called by the UI |
 
 Plugins: `opener` and `dialog` (the native save dialog used by exports). Window permissions live in `capabilities/default.json`.
 
@@ -61,7 +62,7 @@ Everything stays on the user's machine.
 
 | Data | Where |
 | :-- | :-- |
-| Command-bar history and retention | `localStorage`: `archcalc_history`, `archcalc_history_retention` |
+| Command-bar and calculator history, and retention | `localStorage`: `archcalc_history`, `archcalc_history_retention` |
 | Workspaces | `localStorage`: `archcalc_workspaces` |
 | Recent conversions | `localStorage`: `archcalc_recent_conversions` |
 | Sidebar badge (title, subtitle, image) | `localStorage`: `archcalc_workspace_title`, `…_subtitle`, `…_image` |
@@ -85,11 +86,12 @@ features/quotes/
 ├── format.ts       # Currency and number formatting
 ├── components/     # QuoteWorkspace (products → quotes / client orders → editor), QuoteEditor,
 │                   # CombinedView, BreakdownPanel, CompareView, ExportModal, NotesCard,
-│                   # MarkdownField, QuoteSettingsModal
+│                   # MarkdownField, QuoteSettingsModal, RowControls (empty-list hint, remove-row button)
 └── export/
     ├── document.ts       # ExportDoc: one formatted model shared by every document format (a quote or a client order)
     ├── markdown.ts       # ExportDoc → Markdown
     ├── markdown-render.ts# Markdown → HTML (raw HTML escaped, headings nested)
+    ├── markdown-plain.ts # Markdown → plain-text lines for spreadsheet cells and CSV
     ├── pdf.ts            # Markdown → HTML → pdfmake (templates, header band, footer)
     ├── docx.ts           # ExportDoc → Word (markdown-docx.ts converts notes to native Word blocks)
     ├── sheet.ts          # Live Excel workbook (ExcelJS) and CSV; client orders get a Summary + one sheet per quote

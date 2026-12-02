@@ -15,7 +15,7 @@ Run from this directory after `pnpm install`:
 | Command | What it does |
 | :-- | :-- |
 | `pnpm tauri dev` | Run the app with hot reload |
-| `pnpm tauri build` | Build release bundles (`.deb`, `.rpm`, `.msi`, …) |
+| `pnpm tauri build` | Build release bundles (`.deb`, `.rpm`, `.AppImage` on Linux; `.msi`, `.exe` on Windows) |
 | `pnpm dev` | Run only the frontend in a browser (Tauri commands are unavailable) |
 | `pnpm build` | Production build of the frontend (Vite) |
 | `pnpm test` | Unit tests (Vitest) |

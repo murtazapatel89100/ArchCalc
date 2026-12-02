@@ -18,8 +18,8 @@ The official package is available on the AUR. Install it using your preferred he
 yay -S archcalc
 ```
 
-**Direct Download (.deb, .rpm)**
-Pre-compiled binaries for Debian/Ubuntu and Fedora/RHEL derivatives are available on our [Releases page](https://github.com/murtazapatel89100/ArchCalc/releases).
+**Direct Download (.deb, .rpm, .AppImage)**
+Pre-compiled packages for Debian/Ubuntu (`.deb`) and Fedora/RHEL derivatives (`.rpm`), plus a portable `.AppImage` for any other distribution, are available on our [Releases page](https://github.com/murtazapatel89100/ArchCalc/releases).
 
 **Flatpak**
 _(Coming Soon)_ ArchCalc will be available on Flathub shortly.
@@ -43,7 +43,7 @@ ArchCalc opens on the **Dashboard**, whose command bar answers almost anything y
 - Percentages: `18% of 4999`
 - Developer commands: `uuid`, `sha256 hello`, `base64 encode hello`, `now`
 
-Press **Enter** to save a result to your **History**. Use the sidebar to open the scientific **Calculator**, **Workspaces**, **Converters**, **Developer Tools**, **Quote Studio**, the **System** monitor and **Settings** — see the [Feature Tour](/docs/features) for a clip of each. **Ctrl + Space** brings you back to the command bar from anywhere.
+Press **Enter** to save a result to your **History**. Press **/** to focus the command bar, **↑** / **↓** to step through earlier entries and **Esc** to clear it. Use the sidebar to open the scientific **Calculator**, **Workspaces**, **Converters**, **Developer Tools**, **Quote Studio**, the **System** monitor and **Settings** — see the [Feature Tour](/docs/features) for a clip of each. **Ctrl + Space** brings you back to the command bar from anywhere.
 
 ### Build from source
 
@@ -64,7 +64,7 @@ ArchCalc features a full scientific calculator with function buttons above the s
 
 ### DEG / RAD Mode
 
-Toggle the **DEG / RAD** pill at the top of the calculator to switch between degree and radian mode for all trigonometric functions. The toggle is amber when degrees are active.
+Toggle the **DEG / RAD** pill at the top of the calculator to switch between degree and radian mode for all trigonometric functions. The calculator opens in **RAD** mode; the toggle turns amber when degrees are active.
 
 ### Functions
 
@@ -78,7 +78,6 @@ Toggle the **DEG / RAD** pill at the top of the calculator to switch between deg
 | `^` | Power / exponent | `2^10` → `1024` |
 | `x²` | Square shorthand | appends `^2` to the current expression |
 | `n!` | Factorial | `factorial(5)` → `120` |
-| `abs` | Absolute value (type manually) | `abs(-7)` → `7` |
 
 ### Constants
 
@@ -88,6 +87,8 @@ Toggle the **DEG / RAD** pill at the top of the calculator to switch between deg
 | `e` | 2.71828182845904… |
 
 Constants can be used directly in expressions: `sin(π/2)` → `1`, `ln(e)` → `1`.
+
+The bottom row also has **±** to flip the sign of the current entry, and **AC** / **⌫** to clear everything or delete the last character. Every result you evaluate with **=** is saved to your **History**, just like the command bar.
 
 ### Parentheses & Grouping
 

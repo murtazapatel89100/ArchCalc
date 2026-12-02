@@ -12,11 +12,11 @@ async function getLatestRelease() {
         next: { revalidate: 3600 },
       },
     );
-    if (!res.ok) return "v1.0.0";
+    if (!res.ok) return "v1.7.0";
     const data = await res.json();
-    return data.tag_name || "v1.0.0";
+    return data.tag_name || "v1.7.0";
   } catch (_error) {
-    return "v1.0.0";
+    return "v1.7.0";
   }
 }
 
@@ -109,8 +109,9 @@ export default async function Home() {
             </h2>
             <p className="text-muted max-w-2xl">
               Command bar, scientific calculator, workspaces, converters,
-              developer tools, a live system monitor and the new Quote Studio —
-              in under two minutes.
+              developer tools, a live system monitor and Quote Studio, with
+              simple and detailed quotes and client orders — in under three
+              minutes.
             </p>
           </div>
           <Video

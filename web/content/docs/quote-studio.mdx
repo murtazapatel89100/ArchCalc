@@ -12,7 +12,7 @@ Quote Studio is ArchCalc's cost and quotation builder. Pick a builder tile for t
 The **Quote type** switch at the top of every quote picks how much detail goes into the price:
 
 - **Simple** — just the core costs: the builder's rows (filaments, fabrics, work items…), its basic settings and raw materials, one optional **Utilities & overheads** amount, then profit, discount and tax. Use it for a quick everyday quotation. For 3D printing and baking the order quantity is worked out for you: **plates × items per plate** (plus any partial plate) or **batches × pieces per batch**.
-- **Detailed** — everything in Simple plus utilities, labour and the **Overheads & utilities** card, where each overhead gets its own line. You type the order quantity yourself, and ArchCalc shows how many **extra** items your plates or batches make (spares or waste) — or warns you when they make too few.
+- **Detailed** — the same core costs plus utilities and labour (power draw, oven/gas, revisions, serving staff…), with the **Overheads & utilities** card in place of the single amount, so each overhead gets its own line. You type the order quantity yourself, and ArchCalc shows how many **extra** items your plates or batches make (spares or waste) — or warns you when they make too few.
 
 Switching to Simple hides the extra inputs rather than deleting them, so switching back to Detailed brings your power draw, labour and overheads back exactly as they were. The breakdown and every export (PDF, Word, Markdown, Excel and CSV) follow the quote type. New quotes start as Detailed.
 
@@ -65,14 +65,14 @@ Plates don't change the price of one item — that comes from one plate's filame
 ```text
 Simple:    3 plates × 4 per plate      → order quantity 12 (filled in for you)
 Detailed:  3 plates × 4, 10 ordered   → "makes 12 — 2 extra items (spare or waste)"
-Detailed:  3 plates × 4, 14 ordered   → warning: "makes 12 — 2 short of the order"
+Detailed:  3 plates × 4, 14 ordered   → warning: "makes 12 — 2 short."
 ```
 
 When the order doesn't fill the last plate and you'd rather print only what's needed, set **Items on a partial plate**. For 14 items at 3 per plate, enter 4 plates and 2 on a partial plate: `4 plates × 3 per plate + 1 plate of 2` = 14, with nothing spare. Leave it at 0 when you always print full plates. It works in both quote types and doesn't change the price per item, since filament and print time scale with what's on the plate.
 
 Baking works the same way with **batches × pieces per batch** and **pieces in a smaller batch**. Quotes saved before plates and batches existed get just enough for their saved order quantity, so their price doesn't change.
 
-![A simple 3D print quote: no power or overhead inputs, and the order quantity worked out from plates × items per plate](/images/screens/quote-simple.png)
+![A simple 3D print quote: no power inputs, one Utilities & overheads amount, and the order quantity worked out from plates × items per plate](/images/screens/quote-simple.png)
 
 ![Filaments list with two spools — PLA Basic Black and Silk Gold — and the price breakdown listing each filament](/images/screens/quote-filaments.png)
 
@@ -120,8 +120,8 @@ Need more than one block? Add extra sections with the **Terms**, **Payment** or 
 
 Quote Studio is organised as **builder → products → quotes**:
 
-1. Click a builder tile to see **all its products**, newest first, with how many quotes each has, its lowest price per unit and when it was last updated. Create a new product here — it opens straight into its first quote.
-2. Click a product to see **its quotes** with the price per unit, margin and order total of each. Add a new quote, duplicate or delete one, or rename the product.
+1. Click a builder tile to see **all its products**, most recently updated first, with how many quotes each has, its lowest price per unit and when it was last updated. Create a new product here — it opens straight into its first quote.
+2. Click a product to see **its quotes** with the price per unit, margin and order total of each. Add a new quote, duplicate or delete one, rename the product or delete it. Saved client orders are listed below the quotes.
 3. Click a quote to open the editor.
 
 Use the breadcrumbs at the top (**All products › Dragon keychain › PLA Basic**) to step back up.
@@ -130,7 +130,7 @@ Use the breadcrumbs at the top (**All products › Dragon keychain › PLA Basic
 
 ![Quotes list for the Dragon keychain product with a PLA Basic and a PETG quote](/images/screens/quote-list.png)
 
-A product can hold several quotes — for example *PLA Basic*, *PETG* and *Silk PLA* for the same keychain. With two or more, the **Compare** button lines them up side by side and highlights the cheapest cost and highest margin.
+A product can hold several quotes — for example *PLA Basic*, *PETG* and *Silk PLA* for the same keychain. With two or more, the **Compare** button lines them up side by side and highlights the lowest cost and price per unit and the highest profit and margin.
 
 ![Compare view showing PLA Basic and PETG quotes side by side, with the best values highlighted](/images/screens/quote-compare.png)
 
@@ -151,7 +151,7 @@ A client often orders the same product made in different ways — say keychains 
 
 Saved orders are listed under **Client orders** on the product page. Prices are read live from the quotes, so changing a quote's spool price or quantity updates every order it's in; deleting a quote removes it from its orders.
 
-The export has one line per quote (its quantity × price per unit) and one set of totals. With **Include cost breakdown** on, each quote gets its own breakdown section. The Excel export has a **Summary** sheet plus one live sheet per quote with that quote's full breakdown — filaments, materials, price per item. Change a quote's inputs on its sheet and the summary's lines and totals recalculate. In the export window, use the sheet tabs under the preview to look at each one. **CSV** has the summary followed by each quote's sheet.
+The export has one line per quote (its quantity × price per unit) and one set of totals. With **Include cost breakdown** on, each quote gets its own breakdown section. The Excel export has a **Summary** sheet plus one live sheet per quote with that quote's full breakdown — filaments, materials, price per item. Change a quote's inputs on its sheet and the summary's lines and totals recalculate. In the export window, use the sheet tabs above the preview to look at each one. **CSV** has the summary followed by each quote's sheet.
 
 ![Spreadsheet preview of a client order with the PETG sheet tab open, showing that quote's breakdown](/images/screens/quote-order-sheet.png)
 

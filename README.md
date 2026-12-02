@@ -24,7 +24,7 @@
 
 - **Command bar** — type maths, unit conversions (`5 km to mi`), percentages (`18% of 4999`) or developer commands (`uuid`, `sha256 text`, `base64 encode text`, `now`) in one box. <kbd>Ctrl</kbd>+<kbd>Space</kbd> jumps back to it from anywhere.
 - **Scientific calculator** — trigonometry and inverses, logarithms, roots, powers, factorial, π and e, with a DEG/RAD toggle. Expressions are parsed and evaluated by a custom Rust AST engine.
-- **History** — every result is saved locally and searchable, with configurable retention.
+- **History** — every result from the command bar and calculator is saved locally and searchable, with configurable retention.
 - **Workspaces** — notepad-style sheets where each line is calculated live; assign variables and reuse them.
 - **Converters** — length, weight, temperature and storage.
 - **Developer tools** — hash generator, UUIDs, timestamps, Base64, JSON formatter, binary, hex and storage conversions.
@@ -32,7 +32,7 @@
 - **Quote Studio** — cost and quote builders for 3D printing (multiple filament spools and plates), freelancing, baking, tailoring, handmade crafts, catering, printing and home painting.
   - Organise work as **products**, each with several **quotes** you can duplicate and compare.
   - Repeatable rows (spools, fabrics, surfaces, menu items), raw materials, overheads, five profit methods, discount, tax and rounding.
-  - **Simple** quotes for just the core costs, or **Detailed** quotes with utilities, labour and overheads.
+  - **Simple** quotes for just the core costs (with plate or batch counts filling in the order quantity, and utilities as one combined amount), or **Detailed** quotes with utilities, labour and itemised overheads.
   - **Client orders**: combine several quotes of a product (e.g. one per colourway) into one quote for a client, with one discount and tax for the order or each quote's own.
   - Markdown **notes & terms** sections.
   - Export branded **PDF**, **Word** or **Markdown** quotes in five templates — or a **live Excel spreadsheet** whose formulas recalculate when you change an input. CSV too.
@@ -42,7 +42,7 @@
 | :-: | :-: | :-: |
 | ![Scientific calculator](./web/public/images/screens/calculator.png) | ![Quote editor with two filament spools](./web/public/images/screens/quote-filaments.png) | ![Export window in spreadsheet mode](./web/public/images/screens/quote-spreadsheet.png) |
 
-A two-minute tour of every feature is on the [website](https://arch-calc-five.vercel.app) and in the [docs](https://arch-calc-five.vercel.app/docs/features).
+A tour of every feature (under three minutes) is on the [website](https://arch-calc-five.vercel.app) and in the [docs](https://arch-calc-five.vercel.app/docs/features).
 
 ## Install
 
@@ -51,6 +51,7 @@ A two-minute tour of every feature is on the [website](https://arch-calc-five.ve
 | **Arch Linux** | `yay -S archcalc` (or any AUR helper) |
 | **Debian / Ubuntu** | `.deb` from [Releases](https://github.com/murtazapatel89100/ArchCalc/releases) |
 | **Fedora / RHEL** | `.rpm` from [Releases](https://github.com/murtazapatel89100/ArchCalc/releases) |
+| **Other Linux** | Portable `.AppImage` from [Releases](https://github.com/murtazapatel89100/ArchCalc/releases) |
 | **Windows** | `.msi` or `.exe` installer from [Releases](https://github.com/murtazapatel89100/ArchCalc/releases) |
 | Flatpak | Coming soon |
 

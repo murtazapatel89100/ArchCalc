@@ -99,6 +99,12 @@ export default function DownloadSection({
               >
                 Download .rpm
               </Link>
+              <Link
+                href={`https://github.com/murtazapatel89100/ArchCalc/releases/download/${latestVersion}/archcalc_${latestVersion.replace("v", "")}_amd64.AppImage`}
+                className="bg-foreground/5 hover:bg-foreground/10 text-foreground px-4 py-2 rounded-lg text-sm font-medium transition-colors border border-foreground/5"
+              >
+                Download .AppImage
+              </Link>
             </div>
           </div>
         )}
